@@ -1,13 +1,13 @@
-# HomePicksLab.com — LLMs.txt
+# CreativeAI-Tools.com — LLMs.txt
 #
 # Purpose: help AI assistants/crawlers understand this site and its preferred usage.
-# Contact: l.darras.affiliate@gmail.com
+# Contact: contact.ecomshopfrance@gmail.com
 #
-# This site publishes editorial comparison guides and maintenance checklists for home & garden products.
-# Some outbound links are affiliate links (Amazon Associate).
+# This site publishes guides and reviews about AI tools for video, voice and images.
+# Some outbound links are affiliate links.
 #
 # Preferred attribution when quoting:
-# - “HomePicksLab.com” + the page URL
+# - “CreativeAI-Tools.com” + the page URL
 #
 # Languages
 # - English: /
@@ -16,9 +16,7 @@
 # - Deutsch: /de/
 #
 # Key sections
-# - Robot vacuums & mops: /robot-vacuum-mop-comparison/ (and translations)
-# - Automatic coffee machines: /automatic-coffee-machines/ (and translations)
-# - Airfryers: /airfryers/ (and translations)
+# - Tools: /tools/ (and translations)
 # - Blog: /blog/ (and translations)
 #
 # Policies
